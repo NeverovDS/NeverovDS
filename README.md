@@ -1,16 +1,19 @@
-## Hi there 👋
+# Dmitry Neverov
 
-<!--
-**NeverovDS/NeverovDS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Ruby developer focused on fintech, APIs, async processing, and PostgreSQL optimization.
 
-Here are some ideas to get you started:
+## Open Source Contributions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### actual_db_schema
+Contributed to the Ruby gem ecosystem with improvements to database schema tooling.
+
+- Merged PR:
+  https://github.com/widefix/actual_db_schema/pull/170
+
+## Personal Projects
+
+### IP Monitoring Service
+Backend service for monitoring IP availability and calculating network statistics.
+
+Stack:
+Ruby, Roda, PostgreSQL, Sequel, Sidekiq, Redis, Docker
