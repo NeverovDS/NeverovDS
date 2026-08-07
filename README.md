@@ -23,6 +23,13 @@ Based in Warsaw, Poland.
 - **Delivery:** GitHub Actions → OIDC into AWS → build & push to ECR → zero-downtime deploy over SSM
 - **Observability:** CloudWatch logs & alarms + an external uptime watchdog (Python on Lambda) with SNS email alerts
 
+**[askdocs](https://github.com/NeverovDS/askdocs)** — Retrieval-Augmented Generation (RAG) knowledge-base API. Python portfolio project (public, MIT).
+
+- **App:** Python 3.13, FastAPI, async SQLAlchemy 2.0, PostgreSQL + pgvector, Celery + Redis, tiktoken, OpenAI
+- **Pipeline:** async ingestion (upload → parse → token-based chunking → batched embeddings → vector store) on Celery, with idempotent retries and a status machine
+- **Retrieval:** semantic search over pgvector with an HNSW cosine index (~95× faster than exact scan on 20k rows), streamed chat answers (SSE) with citations
+- **Quality:** JWT auth (argon2), per-owner isolation, rate limiting, integration tests, GitHub Actions CI
+
 ## Tech
 
-Ruby on Rails · PostgreSQL · Redis · Sidekiq · REST / GraphQL · Docker · GitHub Actions · AWS · Hotwire
+Ruby on Rails · Python · FastAPI · PostgreSQL · pgvector · Redis · Sidekiq · Celery · REST / GraphQL · Docker · GitHub Actions · AWS · Hotwire
